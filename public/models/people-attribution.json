@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "name": "harper",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/harper-3d-person-woman-business-suit-standing-9fde7f08",
+      "author": "Innerscene, adapted from MakeHuman/MPFB assets",
+      "license": "CC0-1.0",
+      "changes": "Textures resized to 1024px and recompressed; dense meshes simplified for browser performance"
+    },
+    {
+      "name": "driver",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/seated-leaning-forward-3d-person-seated-54eefd12",
+      "author": "Innerscene, adapted from MakeHuman CC0 assets",
+      "license": "CC0-1.0",
+      "changes": "Textures resized to 1024px and recompressed; dense meshes simplified; arms posed in Blender using a temporary skeleton and baked to a static mesh, then forearms and fingers reshaped to grip the shared taxi wheel"
+    }
+  ]
+}

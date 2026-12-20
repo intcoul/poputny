@@ -1,0 +1,50 @@
+{
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "providerLicense": "https://polyhaven.com/license",
+  "preparation": {
+    "download": "python3 scripts/fetch-vegetation.py",
+    "bake": "blender --background --python scripts/bake-vegetation.py",
+    "atlas": "textures/vegetation-atlas.png",
+    "layout": "textures/vegetation-atlas.json",
+    "modification": "Twelve transparent views baked from original 3D models. The leaf-only tree canopy is rendered from three directions; three conifers, three shrubs and three grass forms each occupy one tile. UV bounds trim transparent borders. Runtime geometry uses curved intersecting cards with separate tapered trunks and branches."
+  },
+  "sources": [
+    {
+      "asset": "tree_small_02",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "authors": { "Rico Cilliers": "All" },
+      "tiles": [0, 1, 2]
+    },
+    {
+      "asset": "fir_sapling",
+      "source": "https://polyhaven.com/a/fir_sapling",
+      "authors": { "Rob Tuytel": "Photography", "Rico Cilliers": "Modeling" },
+      "tiles": [3, 4, 5]
+    },
+    {
+      "asset": "shrub_02",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "authors": { "Rico Cilliers": "All" },
+      "tiles": [6, 7, 8]
+    },
+    {
+      "asset": "grass_medium_01",
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "authors": { "Rob Tuytel": "Photography", "Rico Cilliers": "Modeling" },
+      "tiles": [9, 10, 11]
+    },
+    {
+      "asset": "bark_brown_01",
+      "source": "https://polyhaven.com/a/bark_brown_01",
+      "authors": { "Rob Tuytel": "All" },
+      "files": ["textures/vegetation-bark-albedo.jpg", "textures/vegetation-bark-normal.jpg"]
+    },
+    {
+      "asset": "stone_wall",
+      "source": "https://polyhaven.com/a/stone_wall",
+      "authors": { "Charlotte Baglioni": "Photography", "Dario Barresi": "Processing" },
+      "files": ["textures/viaduct-stone-albedo.jpg", "textures/viaduct-stone-normal.jpg"]
+    }
+  ]
+}

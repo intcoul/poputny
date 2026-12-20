@@ -1,0 +1,55 @@
+ПОПУТНЫЙ — записи окружения
+
+1. train-wheels.mp3
+Original: Tren de Soller train wheels on the tracks
+Author: Tomas_Mulcahy
+Source: https://freesound.org/people/Tomas_Mulcahy/sounds/872008/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Changes: excerpt 00:02–00:50, low/high-pass filtering, mild low-mid EQ, level adjustment, crossfaded loop seam, MP3 conversion.
+Recorded inside a quiet passenger carriage. Used for rail/wheel and carriage sounds, not as a claim to reproduce a particular Russian train.
+
+2. train-room.mp3
+Original: Train interior
+Author: Throndronis
+Source: https://freesound.org/people/Throndronis/sounds/799526/
+License: Creative Commons Zero (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: excerpt 00:04–00:59, low-frequency filtering, level adjustment, crossfaded loop seam, MP3 conversion.
+
+3. car-road.mp3
+Original: Car Driving Interior
+Author: squareal
+Source: https://freesound.org/people/squareal/sounds/237374/
+License: Creative Commons Zero (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: excerpt 00:03–01:23, filtering, level adjustment, crossfaded loop seam, MP3 conversion.
+Original vehicle: Volkswagen Tiguan. Recorded with Neumann KM185 and Oktava MK-012 microphones.
+
+4. car-idle.mp3
+Original: car_idle_26
+Author: harrirekola
+Source: https://freesound.org/people/harrirekola/sounds/775085/
+License: Creative Commons Zero (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: excerpt 00:00.3–00:05, filtering for interior perspective, level adjustment, crossfaded loop seam, MP3 conversion.
+
+4a. car-exterior.wav
+Original: Petrol Car Start
+Author: apintofmild
+Source: https://freesound.org/people/apintofmild/sounds/726654/
+License: Creative Commons Zero (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: exterior idle excerpt 00:23–00:36, rumble reduction, EQ, mono mix, level adjustment and crossfaded loop. The game filters the same motor from inside the cabin.
+
+5. steps/wood-0.mp3 through wood-4.mp3
+   steps/concrete-0.mp3 through concrete-4.mp3
+   steps/carpet-0.mp3 through carpet-4.mp3
+Original pack: Impact Sounds 1.0
+Author: Kenney
+Source: https://kenney.nl/assets/impact-sounds
+License: Creative Commons Zero (CC0 1.0)
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: level adjustment and MP3 conversion. Runtime applies subtle playback-rate and volume variation; concrete samples are filtered differently indoors and outdoors.
+
+These recordings are included locally. The game does not stream sound from third-party services. Music is the project's own procedural composition. Existing station announcements are separate from these recordings.

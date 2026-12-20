@@ -1,0 +1,294 @@
+{
+  "licenseSource": "https://polyhaven.com/license",
+  "assets": [
+    {
+      "name": "fabric",
+      "asset": "denim_fabric_04",
+      "source": "https://polyhaven.com/a/denim_fabric_04",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/fabric-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_diff_1k.jpg",
+          "bytes": 942399
+        },
+        "normal": {
+          "file": "textures/fabric-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_nor_gl_1k.jpg",
+          "bytes": 948018
+        },
+        "roughness": {
+          "file": "textures/fabric-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_04/denim_fabric_04_rough_1k.jpg",
+          "bytes": 939925
+        }
+      }
+    },
+    {
+      "name": "wood",
+      "asset": "fine_grained_wood",
+      "source": "https://polyhaven.com/a/fine_grained_wood",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/wood-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+          "bytes": 336305
+        },
+        "normal": {
+          "file": "textures/wood-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+          "bytes": 193626
+        },
+        "roughness": {
+          "file": "textures/wood-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_rough_1k.jpg",
+          "bytes": 215155
+        }
+      }
+    },
+    {
+      "name": "floor",
+      "asset": "linoleum_brown",
+      "source": "https://polyhaven.com/a/linoleum_brown",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/floor-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/linoleum_brown/linoleum_brown_diff_1k.jpg",
+          "bytes": 684269
+        },
+        "normal": {
+          "file": "textures/floor-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/linoleum_brown/linoleum_brown_nor_gl_1k.jpg",
+          "bytes": 555729
+        },
+        "roughness": {
+          "file": "textures/floor-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/linoleum_brown/linoleum_brown_rough_1k.jpg",
+          "bytes": 617859
+        }
+      }
+    },
+    {
+      "name": "metal",
+      "asset": "metal_plate_02",
+      "source": "https://polyhaven.com/a/metal_plate_02",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/metal-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+          "bytes": 625917
+        },
+        "normal": {
+          "file": "textures/metal-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+          "bytes": 183264
+        },
+        "roughness": {
+          "file": "textures/metal-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_rough_1k.jpg",
+          "bytes": 911772
+        }
+      }
+    },
+    {
+      "name": "wall",
+      "asset": "painted_plaster_wall",
+      "source": "https://polyhaven.com/a/painted_plaster_wall",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/wall-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_diff_1k.jpg",
+          "bytes": 686726
+        },
+        "normal": {
+          "file": "textures/wall-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_nor_gl_1k.jpg",
+          "bytes": 900461
+        },
+        "roughness": {
+          "file": "textures/wall-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_rough_1k.jpg",
+          "bytes": 354762
+        }
+      }
+    },
+    {
+      "name": "linen",
+      "asset": "cotton_jersey",
+      "source": "https://polyhaven.com/a/cotton_jersey",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/linen-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+          "bytes": 581360
+        },
+        "normal": {
+          "file": "textures/linen-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_gl_1k.jpg",
+          "bytes": 678670
+        },
+        "roughness": {
+          "file": "textures/linen-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_rough_1k.jpg",
+          "bytes": 865264
+        }
+      }
+    },
+    {
+      "name": "tree-billboard",
+      "asset": "tree_small_02",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "file": "textures/tree-billboard.png",
+      "modification": "Rendered from the original CC0 glTF model in Blender with transparent background at 1024x1024."
+    },
+    {
+      "name": "ground",
+      "asset": "grass_ground",
+      "source": "https://polyhaven.com/a/grass_ground",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/ground-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+          "bytes": 876584
+        },
+        "normal": {
+          "file": "textures/ground-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_gl_1k.jpg",
+          "bytes": 1310516
+        },
+        "roughness": {
+          "file": "textures/ground-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_rough_1k.jpg",
+          "bytes": 328190
+        }
+      }
+    },
+    {
+      "name": "night-sky",
+      "asset": "qwantani_moon_noon_puresky",
+      "source": "https://polyhaven.com/a/qwantani_moon_noon_puresky",
+      "api": "https://api.polyhaven.com/files/qwantani_moon_noon_puresky",
+      "license": "CC0-1.0",
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "file": "environment/night.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/qwantani_moon_noon_puresky_1k.hdr",
+      "bytes": 1220313,
+      "md5": "2438bdf37b5d679b6f5ee46f7e18384c"
+    },
+    {
+      "name": "asphalt",
+      "asset": "asphalt_02",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/asphalt-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+          "bytes": 731707
+        },
+        "normal": {
+          "file": "textures/asphalt-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+          "bytes": 1240122
+        },
+        "roughness": {
+          "file": "textures/asphalt-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+          "bytes": 544032
+        }
+      }
+    },
+    {
+      "name": "paving",
+      "asset": "pavement_03",
+      "source": "https://polyhaven.com/a/pavement_03",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/paving-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_03/pavement_03_diff_1k.jpg",
+          "bytes": 1119611
+        },
+        "normal": {
+          "file": "textures/paving-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_03/pavement_03_nor_gl_1k.jpg",
+          "bytes": 1180142
+        },
+        "roughness": {
+          "file": "textures/paving-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_03/pavement_03_rough_1k.jpg",
+          "bytes": 498023
+        }
+      }
+    },
+    {
+      "name": "brick",
+      "asset": "red_brick",
+      "source": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/brick-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+          "bytes": 766044
+        },
+        "normal": {
+          "file": "textures/brick-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_nor_gl_1k.jpg",
+          "bytes": 1052038
+        },
+        "roughness": {
+          "file": "textures/brick-roughness.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_rough_1k.jpg",
+          "bytes": 178614
+        }
+      }
+    },
+    {
+      "name": "fir-understory",
+      "asset": "fir_sapling",
+      "source": "https://polyhaven.com/a/fir_sapling",
+      "license": "CC0-1.0",
+      "files": [
+        "models/fir.glb",
+        "textures/fir-billboard.png"
+      ],
+      "modification": "Optimized first source tree in Blender to 14,166 triangles; rendered the three original saplings as a transparent distant vegetation atlas."
+    },
+    {
+      "name": "railway-ballast",
+      "asset": "gravel_floor",
+      "source": "https://polyhaven.com/a/gravel_floor",
+      "license": "CC0-1.0",
+      "maps": {
+        "albedo": {
+          "file": "textures/ballast-albedo.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor/gravel_floor_diff_1k.jpg",
+          "bytes": 1327302
+        },
+        "normal": {
+          "file": "textures/ballast-normal.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor/gravel_floor_nor_gl_1k.jpg",
+          "bytes": 1538430
+        }
+      }
+    },
+    {
+      "name": "moon-lroc",
+      "source": "https://svs.gsfc.nasa.gov/4720",
+      "credit": "NASA’s Scientific Visualization Studio / LRO / LROC",
+      "file": "textures/moon-lroc.jpg",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg"
+    }
+  ]
+}

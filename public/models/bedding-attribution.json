@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "files": [
+        "pillow.glb",
+        "home-bedding.glb"
+      ],
+      "geometry": "Original project geometry created in Blender; pillow seams and pressure folds, cloth simulation over a mattress, and authored duvet folds",
+      "textures": [
+        {
+          "asset": "cotton_jersey",
+          "source": "https://polyhaven.com/a/cotton_jersey",
+          "license": "CC0-1.0"
+        },
+        {
+          "asset": "denim_fabric_04",
+          "source": "https://polyhaven.com/a/denim_fabric_04",
+          "license": "CC0-1.0"
+        }
+      ]
+    }
+  ]
+}
